@@ -1,0 +1,231 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, #e3f2fd 0%, #f3e5f5 100%);
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+.header {
+    background: linear-gradient(135deg, #d32f2f 0%, #1976d2 100%);
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+.title {
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.subtitle {
+    font-size: 1.1rem;
+    opacity: 0.9;
+}
+
+.search-container {
+    padding: 30px 20px;
+    background: #f8f9fa;
+    border-bottom: 2px solid #e9ecef;
+}
+
+.search-box {
+    display: flex;
+    gap: 10px;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.search-input {
+    flex: 1;
+    padding: 15px 20px;
+    border: 2px solid #1976d2;
+    border-radius: 25px;
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+
+.search-input:focus {
+    border-color: #d32f2f;
+    box-shadow: 0 0 0 3px rgba(211, 47, 47, 0.1);
+}
+
+.search-btn {
+    padding: 15px 25px;
+    background: linear-gradient(135deg, #d32f2f 0%, #1976d2 100%);
+    color: white;
+    border: none;
+    border-radius: 25px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.search-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(211, 47, 47, 0.3);
+}
+
+.search-btn:active {
+    transform: translateY(0);
+}
+
+.results-container {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.welcome-message h2 {
+    color: #1976d2;
+    margin-bottom: 20px;
+    font-size: 1.8rem;
+}
+
+.welcome-message p {
+    color: #666;
+    margin-bottom: 15px;
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+
+.word-details {
+    padding: 30px;
+    background: #f8f9fa;
+    border-radius: 15px;
+    margin: 20px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.word-header {
+    text-align: center;
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 2px solid #e9ecef;
+}
+
+.word-title {
+    color: #d32f2f;
+    font-size: 2.2rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.pronunciation {
+    color: #1976d2;
+    font-size: 1.1rem;
+    font-style: italic;
+}
+
+.definition-section,
+.example-section,
+.fun-fact-section {
+    margin-bottom: 25px;
+}
+
+.definition-section h3,
+.example-section h3,
+.fun-fact-section h3 {
+    color: #d32f2f;
+    margin-bottom: 10px;
+    font-size: 1.3rem;
+}
+
+.definition,
+.example,
+.fun-fact {
+    color: #333;
+    font-size: 1.1rem;
+    line-height: 1.6;
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    border-left: 4px solid #1976d2;
+}
+
+.example {
+    border-left-color: #d32f2f;
+    font-style: italic;
+}
+
+.fun-fact {
+    border-left-color: #4caf50;
+    background: #e8f5e8;
+}
+
+.error-message {
+    text-align: center;
+    padding: 30px;
+    color: #d32f2f;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    .search-box {
+        flex-direction: column;
+    }
+    
+    .search-input,
+    .search-btn {
+        width: 100%;
+    }
+    
+    .title {
+        font-size: 2rem;
+    }
+    
+    .word-title {
+        font-size: 1.8rem;
+    }
+}
+
+/* Animation for search results */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.word-details {
+    animation: fadeIn 0.5s ease;
+}
+
+/* Loading animation */
+.loading {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    border: 3px solid #f3f3f3;
+    border-top: 3px solid #1976d2;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}

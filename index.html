@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juwon's Word Explorer</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1 class="title">📚 Juwon's Word Explorer</h1>
+            <p class="subtitle">Your fun & educational dictionary</p>
+        </header>
+
+        <section id="wordOfTheDay" class="word-of-the-day">
+            <h2>Word of the Day</h2>
+            <div id="wotdContent" class="wotd-content">
+                <h3 id="wotdWord" class="word-title"></h3>
+                <span id="wotdPronunciation" class="pronunciation"></span>
+                <p id="wotdDefinition" class="definition"></p>
+                <p id="wotdExample" class="example"></p>
+                <p id="wotdFunFact" class="fun-fact"></p>
+            </div>
+        </section>
+
+        <div class="search-container">
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="Search for any word..." class="search-input">
+                <button id="searchBtn" class="search-btn">🔍 Search</button>
+            </div>
+        </div>
+
+        <div id="results" class="results-container">
+            <div class="welcome-message">
+                <h2>Welcome to Word Explorer!</h2>
+                <p>Type any word in the search bar above to discover its meaning, pronunciation, and examples.</p>
+                <p>Try searching for words like: "computer", "adventure", "science", or "imagination"</p>
+            </div>
+        </div>
+
+        <div id="wordDetails" class="word-details" style="display: none;">
+            <div class="word-header">
+                <h2 id="wordTitle" class="word-title"></h2>
+                <span id="wordPronunciation" class="pronunciation"></span>
+            </div>
+            
+            <div class="definition-section">
+                <h3>Definition</h3>
+                <p id="wordDefinition" class="definition"></p>
+            </div>
+
+            <div class="example-section">
+                <h3>Example</h3>
+                <p id="wordExample" class="example"></p>
+            </div>
+
+            <div class="fun-fact-section">
+                <h3>Fun Fact</h3>
+                <p id="wordFunFact" class="fun-fact"></p>
+            </div>
+        </div>
+
+        <div id="errorMessage" class="error-message" style="display: none;">
+            <p>Word not found! Try searching for another word.</p>
+        </div>
+    </div>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
